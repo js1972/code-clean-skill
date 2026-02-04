@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Clean"
+  short_description: "Find TODOs, dead code, lint issues"
+  default_prompt: "Use $code-clean to audit this repo for TODOs, dead code, lint issues, and structure priorities."
